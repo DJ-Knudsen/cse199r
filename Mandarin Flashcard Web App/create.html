@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Cards | Title of App</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo" lang="zh-CN" aria-label="Home">学</a>
+      <h1 class="app-title">Title of App</h1>
+    </div>
+
+    <nav class="main-nav">
+      <a href="review.html">Review Cards</a>
+      <a href="index.html">Practice</a>
+      <a href="create.html" class="active">Create Cards</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="page-heading">
+      <h2>Create Cards</h2>
+      <p>Add a new word to your deck.</p>
+    </div>
+
+    <div class="create-layout">
+
+      <form class="card-form">
+        <div class="field">
+          <label for="hanzi-input">Character</label>
+          <input type="text" id="hanzi-input" name="hanzi" class="hanzi-input" lang="zh-CN" placeholder="好" required>
+        </div>
+
+        <div class="field">
+          <label for="pinyin-input">Pinyin</label>
+          <input type="text" id="pinyin-input" name="pinyin" placeholder="hǎo" required>
+          <p class="field-help">Include the tone mark, like hǎo.</p>
+        </div>
+
+        <div class="field">
+          <label for="english-input">English meaning</label>
+          <input type="text" id="english-input" name="english" placeholder="good; well" required>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn-secondary">Clear</button>
+          <button type="submit" class="btn btn-primary">Save card</button>
+        </div>
+      </form>
+
+      <aside class="recent">
+        <h3>Recently added</h3>
+        <ul class="recent-list">
+          <li><span class="recent-hanzi" lang="zh-CN">爱</span><span class="recent-pinyin">ài</span><span>to love</span></li>
+          <li><span class="recent-hanzi" lang="zh-CN">书</span><span class="recent-pinyin">shū</span><span>book</span></li>
+          <li><span class="recent-hanzi" lang="zh-CN">茶</span><span class="recent-pinyin">chá</span><span>tea</span></li>
+        </ul>
+      </aside>
+
+    </div>
+  </main>
+
+</body>
+</html>

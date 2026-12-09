@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Cards | Title of App</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo" lang="zh-CN" aria-label="Home">学</a>
+      <h1 class="app-title">Title of App</h1>
+    </div>
+
+    <nav class="main-nav">
+      <a href="review.html" class="active">Review Cards</a>
+      <a href="index.html">Practice</a>
+      <a href="create.html">Create Cards</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="page-heading">
+      <h2>Review Cards</h2>
+      <p>All 12 cards in your deck, grouped by how well you know them.</p>
+    </div>
+
+    <section class="deck-group">
+      <h3 class="group-title">
+        <span class="tag dont-know">Don't know it</span>
+        <span class="group-count">4 cards</span>
+      </h3>
+      <ul class="tile-grid">
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">喝</p><p class="tile-pinyin">hē</p><p class="tile-english">to drink</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">茶</p><p class="tile-pinyin">chá</p><p class="tile-english">tea</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">书</p><p class="tile-pinyin">shū</p><p class="tile-english">book</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">爱</p><p class="tile-pinyin">ài</p><p class="tile-english">to love</p></li>
+      </ul>
+    </section>
+
+    <section class="deck-group">
+      <h3 class="group-title">
+        <span class="tag kind-of">Kind of know it</span>
+        <span class="group-count">3 cards</span>
+      </h3>
+      <ul class="tile-grid">
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">吃</p><p class="tile-pinyin">chī</p><p class="tile-english">to eat</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">水</p><p class="tile-pinyin">shuǐ</p><p class="tile-english">water</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">学</p><p class="tile-pinyin">xué</p><p class="tile-english">to study</p></li>
+      </ul>
+    </section>
+
+    <section class="deck-group">
+      <h3 class="group-title">
+        <span class="tag know">I know it</span>
+        <span class="group-count">5 cards</span>
+      </h3>
+      <ul class="tile-grid">
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">好</p><p class="tile-pinyin">hǎo</p><p class="tile-english">good; well</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">你</p><p class="tile-pinyin">nǐ</p><p class="tile-english">you</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">我</p><p class="tile-pinyin">wǒ</p><p class="tile-english">I; me</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">大</p><p class="tile-pinyin">dà</p><p class="tile-english">big</p></li>
+        <li class="tile"><p class="tile-hanzi" lang="zh-CN">人</p><p class="tile-pinyin">rén</p><p class="tile-english">person</p></li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+</html>

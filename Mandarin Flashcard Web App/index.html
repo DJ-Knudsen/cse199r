@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice | Mandarin Flashcard Web App</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo" lang="zh-CN" aria-label="Home">学</a>
+      <h1 class="app-title">Mandarin Flashcard Web App</h1>
+    </div>
+
+    <nav class="main-nav">
+      <a href="review.html">Review Cards</a>
+      <a href="index.html" class="active">Practice</a>
+      <a href="create.html">Create Cards</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="practice">
+      <h2 class="visually-hidden">Practice</h2>
+      <p class="progress">Card 1 of 12</p>
+
+      <div class="card-scene">
+        <input type="checkbox" id="flip" class="visually-hidden">
+
+        <div class="card">
+
+          <div class="card-face card-front">
+            <div class="hanzi-box">
+              <p class="hanzi" lang="zh-CN">好</p>
+            </div>
+
+            <input type="checkbox" id="show-pinyin" class="visually-hidden">
+            <label for="show-pinyin" class="pinyin">
+              <span class="pinyin-hint">Show pinyin</span>
+              <span class="pinyin-text">hǎo</span>
+            </label>
+
+            <button type="button" class="audio-btn" aria-label="Play pronunciation">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 9h3l5-4v14l-5-4H4z"/>
+                <path d="M16 9a4 4 0 0 1 0 6"/>
+                <path d="M19 6a8 8 0 0 1 0 12"/>
+              </svg>
+            </button>
+
+            <label for="flip" class="flip-area">
+              <span class="flip-hint">Click to flip</span>
+            </label>
+          </div>
+
+          <div class="card-face card-back">
+            <p class="back-hanzi" lang="zh-CN">好</p>
+            <p class="english">good; well</p>
+
+            <label for="flip" class="flip-area">
+              <span class="flip-hint">Click to flip back</span>
+            </label>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="answer-buttons">
+        <button type="button" class="answer-btn dont-know">Don't know it</button>
+        <button type="button" class="answer-btn know">I know it</button>
+        <button type="button" class="answer-btn kind-of">Kind of know it</button>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
